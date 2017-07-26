@@ -16,4 +16,4 @@ wget http://sourceforge.net/projects/dp4j/files/1.2/TESTDRIVE ; chmod +x TESTDRI
 
 ## DP4J FOR THE SINGLETON DESIGN PATTERN
 
-You can also use dp4j to implement the Singleton design pattern in Java by using the class annotation @Singleton. Find out more here.
+You can also use dp4j to implement the Singleton design pattern in Java by using the class annotation [@Singleton. Find out more here](https://github.com/gk2go/dp4j/wiki/Singleton).
