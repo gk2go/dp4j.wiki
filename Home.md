@@ -1,4 +1,4 @@
-<img align="right" src="https://github.com/gk2go/dp4j/blob/master/graphics/wiki/9494408_orig.png?raw=true" width="570">
+<img src="https://github.com/gk2go/dp4j/blob/master/graphics/wiki/9494408_orig.png?raw=true">
 
 > Dp4j is a Java tool that let's you test private methods as if they were not private,  because dp4j will analyze your test code and generate the necessary Java code to access the private methods and make your JUnit test compile.
 >
