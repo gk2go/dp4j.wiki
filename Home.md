@@ -10,9 +10,9 @@ DOWNLOAD DP4J.JAR
 
 No time to read more?! Want to try it right away?  Open a Unix terminal and execute the following command. It will download and run the TESTDRIVE script documented here.
 
-`
+```
 wget http://sourceforge.net/projects/dp4j/files/1.2/TESTDRIVE ; chmod +x TESTDRIVE ; ./TESTDRIVE
-`
+```
 
 ## DP4J FOR THE SINGLETON DESIGN PATTERN
 
