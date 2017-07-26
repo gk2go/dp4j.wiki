@@ -21,7 +21,7 @@ The TESTDRIVE script below (download using command above) is a Unix script that 
 2. Create a sample Java test file (Test10.java) that illegally attempts to access private methods in another class.
 3. Successfully compile Test10.java with the downloaded dp4j.jar in the CLASSPATH (you must have Java's JDK installed).
 
-Please note, below is an incomplete edition of the TESTDRIVE script, abbreviated for presentation clarity. To download the full script use the Unix command above, or view it here.
+Please note, below is an incomplete edition of the TESTDRIVE script, abbreviated for presentation clarity. To download the full script use the Unix command above, or view it [here](http://sourceforge.net/projects/dp4j/files/1.1/TESTDRIVE/download).
 
 ```
 curl -D log -O --fail -L http://downloads.sourceforge.net/project/dp4j/$v/$jar_file
