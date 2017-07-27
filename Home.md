@@ -1,10 +1,8 @@
-<img src="https://github.com/gk2go/dp4j/blob/master/graphics/wiki/9494408_orig.png?raw=true">
-
-> Dp4j is a Java tool that let's you test private methods as if they were not private,  because dp4j will analyze your test code and generate the necessary Java code to access the private methods and make your JUnit test compile.
->
-> [Click here to find out how it works](https://github.com/gk2go/dp4j/wiki/Testscript).
+> Dp4j is a Java tool that let's you test private methods as if they were not private,  because dp4j will analyze your test code and generate the necessary Java code to access the private methods and make your JUnit test compile ([find out how it works](https://github.com/gk2go/dp4j/wiki/Testscript)).
 
 [**DOWNLOAD DP4J.JAR**](http://sourceforge.net/projects/dp4j/files/latest/download)
+
+<img src="https://github.com/gk2go/dp4j/blob/master/graphics/wiki/9494408_orig.png?raw=true">
 
 ## DP4J USAGE DEMO
 
