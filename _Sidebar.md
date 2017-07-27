@@ -1,4 +1,4 @@
-[**Download**](http://sourceforge.net/projects/dp4j/files/latest/download)
+[**Download**](https://github.com/gk2go/dp4j/releases/download/dp4j-1.2/dp4j-1.2-jar-with-dependencies.jar)
 
 [**Javadoc**](http://dp4j.sourceforge.net/apidocs/)
 
