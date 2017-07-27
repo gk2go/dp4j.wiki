@@ -16,19 +16,19 @@ javac -cp dp4j-1.0-jar-with-dependencies.jar -Averbose=true REPLACE-WITH-YOUR-JA
 
 ## DOES IT WORK WITH JAVA 7?
 
-Yes, Dp4j was developed against the Java 6 Compiler API to work with Java 5+ Projects. The demo project [dp4jmaventest.zip](https://sourceforge.net/projects/dp4j/files/) has also been [compiled and tested successfully using jdk1.7.0_51](https://github.com/gk2go/dp4j/issues/17).
+Yes, Dp4j was developed against the Java 6 Compiler API to work with Java 5+ Projects. The demo project [dp4jmaventest.zip](https://github.com/gk2go/dp4j/files/1179438/dp4jmaventest.zip) has also been [compiled and tested successfully using jdk1.7.0_51](https://github.com/gk2go/dp4j/issues/17).
 
 ## DOES IT WORK WITH ECLIPSE?
 
-Only if you use the Standard Java Compiler (through Maven or otherwise). Eclipse use its own Java Compiler, while dp4j interacts with javac internal APIs. But if you use Maven/[m2eclipse](http://m2eclipse.sonatype.org/) then you can specify to use the javac compiler. [dp4jmaventest.zip](https://sourceforge.net/projects/dp4j/files/) demonstrates. IntelliJ uses Oracle's Java Compiler, just as NetBeans does.
+Only if you use the Standard Java Compiler (through Maven or otherwise). Eclipse use its own Java Compiler, while dp4j interacts with javac internal APIs. But if you use Maven/[m2eclipse](http://m2eclipse.sonatype.org/) then you can specify to use the javac compiler. [dp4jmaventest.zip](https://github.com/gk2go/dp4j/files/1179438/dp4jmaventest.zip) demonstrates. IntelliJ uses Oracle's Java Compiler, just as NetBeans does.
 
 ## HOW TO USE DP4J IN A MAVEN PROJECT?
 
-Dp4j is build using Maven and is [published directly to the Maven Central Repository](http://search.maven.org/#artifactdetails|com.dp4j|dp4j|1.2|jar) so that you don't have to add any new Repository to you POM. [Click here to download an example Maven project using Dp4j](http://sourceforge.net/projects/dp4j/files/1.1/dp4jmaventest.zip/download).
+Dp4j is build using Maven and is [published directly to the Maven Central Repository](http://search.maven.org/#artifactdetails|com.dp4j|dp4j|1.2|jar) so that you don't have to add any new Repository to you POM. [Click here to download an example Maven project using Dp4j](https://github.com/gk2go/dp4j/files/1179438/dp4jmaventest.zip).
 
 ## HOW TO USE DP4J IN AN IVY PROJECT?
 
-Since [Dp4j is published on the Central Repository](http://search.maven.org/#artifactdetails|com.dp4j|dp4j|1.2|jar), you can declare a dependency to it [as shown on the repo](http://search.maven.org/#artifactdetails|com.dp4j|dp4j|1.2|jar). You may however also need to configure annotations processing in your build configuration, [as done in the pom.xml of this Maven project](http://sourceforge.net/projects/dp4j/files/1.1/dp4jmaventest.zip/download).
+Since [Dp4j is published on the Central Repository](http://search.maven.org/#artifactdetails|com.dp4j|dp4j|1.2|jar), you can declare a dependency to it [as shown on the repo](http://search.maven.org/#artifactdetails|com.dp4j|dp4j|1.2|jar). You may however also need to configure annotations processing in your build configuration, [as done in the pom.xml of this Maven project](https://github.com/gk2go/dp4j/files/1179438/dp4jmaventest.zip).
 
 ## HOW TO HELP?
 
