@@ -2,6 +2,6 @@
 
 [**Javadoc**](http://dp4j.sourceforge.net/apidocs/)
 
-[**Source Code**](http://sourceforge.net/p/dp4j/code/ci/default/tree/)
+[**Source Code**](https://github.com/gk2go/dp4j/tree/master/src/main/java/com/dp4j)
 
 [**Linkedin**](https://qa.linkedin.com/in/gk2go)
