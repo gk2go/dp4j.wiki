@@ -11,7 +11,7 @@ Once done with that, your code will compile and run successfully, because your i
 To test all of this in action, use the following Unix command to download and run the TESTDRIVE script described below:
 
 ```
-wget http://sourceforge.net/projects/dp4j/files/1.2/TESTDRIVE ; chmod +x TESTDRIVE ; ./TESTDRIVE
+wget https://github.com/gk2go/dp4j/releases/download/dp4j-1.2/TESTDRIVE ; chmod +x TESTDRIVE ; ./TESTDRIVE
 ```
 
 ## SCRIPT TO TESTDRIVE DP4J ANNOTATION PROCESSING
